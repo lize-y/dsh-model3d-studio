@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='297.0mm' height='210.0mm' viewBox='0 0 297.0 210.0'>
+<style>
+.frame{fill:none;stroke:#191919;stroke-width:.8}
+.rule{fill:none;stroke:#191919;stroke-width:.2}
+.vis{fill:none;stroke:#111;stroke-width:.42}
+.thin{fill:none;stroke:#555;stroke-width:.26;stroke-dasharray:2.4 1.6}
+.dim{stroke:#111;stroke-width:.22;fill:none}
+.solid{fill:#111;stroke:none}
+text{font-family:'Helvetica Neue',Arial,'PingFang SC','Noto Sans SC',sans-serif;fill:#121212}
+.t-cap{font-size:4.6;font-weight:600}
+.t-dim{font-size:4.2}
+.t-note{font-size:3.6;fill:#3d3d3d}
+.t-title{font-size:7.2;font-weight:700}
+.t-field{font-size:3.4;fill:#4a4a4a}
+.t-fieldv{font-size:4.4}
+</style>
+<rect class='frame' x='10.0' y='10.0' width='277.0' height='190.0'/>
+<rect class='rule' x='13.0' y='13.0' width='271.0' height='184.0'/>
+<text class='t-cap' x='24.0' y='21.0'>主视图</text>
+<rect class='vis' x='24.000' y='26.000' width='40.000' height='20.000'/>
+<line class='dim' x1='24.000' y1='55.000' x2='64.000' y2='55.000'/>
+<polygon class='solid' points='24.000,55.000 25.800,55.576 25.800,54.424'/>
+<polygon class='solid' points='64.000,55.000 62.200,55.576 62.200,54.424'/>
+<text class='t-dim' x='44.000' y='52.800' text-anchor='middle'>40</text>
+<line class='dim' x1='15.000' y1='26.000' x2='15.000' y2='46.000'/>
+<polygon class='solid' points='15.000,26.000 15.576,27.800 14.424,27.800'/>
+<polygon class='solid' points='15.000,46.000 15.576,44.200 14.424,44.200'/>
+<text class='t-dim' x='13.000' y='37.500' text-anchor='end'>20</text>
+<text class='t-cap' x='24.0' y='73.0'>俯视图</text>
+<rect class='vis' x='24.000' y='78.000' width='40.000' height='40.000'/>
+<circle class='vis' cx='28.000' cy='82.000' r='2.150'/>
+<circle class='vis' cx='28.000' cy='114.000' r='2.150'/>
+<circle class='vis' cx='60.000' cy='82.000' r='2.150'/>
+<circle class='vis' cx='60.000' cy='114.000' r='2.150'/>
+<line class='dim' x1='24.000' y1='127.000' x2='64.000' y2='127.000'/>
+<polygon class='solid' points='24.000,127.000 25.800,127.576 25.800,126.424'/>
+<polygon class='solid' points='64.000,127.000 62.200,127.576 62.200,126.424'/>
+<text class='t-dim' x='44.000' y='124.800' text-anchor='middle'>40</text>
+<text class='t-cap' x='96.0' y='21.0'>左视图</text>
+<rect class='vis' x='96.000' y='26.000' width='40.000' height='20.000'/>
+<line class='dim' x1='96.000' y1='55.000' x2='136.000' y2='55.000'/>
+<polygon class='solid' points='96.000,55.000 97.800,55.576 97.800,54.424'/>
+<polygon class='solid' points='136.000,55.000 134.200,55.576 134.200,54.424'/>
+<text class='t-dim' x='116.000' y='52.800' text-anchor='middle'>40</text>
+<text class='t-note' x='24.0' y='138.0'>4 × Ø4.3</text>
+<text class='t-note' x='24.0' y='143.0'>孔距 32 × 32</text>
+<text class='t-note' x='24.0' y='148.0'>圆角 R2</text>
+<text class='t-note' x='24.0' y='153.0'>示意图，最终以模型为准</text>
+<rect class='rule' x='175.0' y='168.0' width='112.0' height='32.0'/>
+<line class='rule' x1='175.0' y1='180.0' x2='287.0' y2='180.0'/>
+<line class='rule' x1='175.0' y1='191.0' x2='287.0' y2='191.0'/>
+<line class='rule' x1='241.0' y1='180.0' x2='241.0' y2='200.0'/>
+<text class='t-title' x='178.0' y='176.4'>4020 风扇方形薄壁外壳</text>
+<text class='t-field' x='178.0' y='179.0'>图名</text>
+<text class='t-field' x='178.0' y='186.0'>比例</text><text class='t-fieldv' x='189.0' y='186.0'>1 : 1</text>
+<text class='t-field' x='215.0' y='186.0'>单位</text><text class='t-fieldv' x='225.0' y='186.0'>mm</text>
+<text class='t-field' x='178.0' y='197.0'>材料</text><text class='t-fieldv' x='189.0' y='197.0'>PETG</text>
+<text class='t-field' x='244.0' y='186.0'>规格草图（未建模）</text>
+<text class='t-field' x='244.0' y='197.0'>按 part.spec.md 推定</text>
+</svg>
